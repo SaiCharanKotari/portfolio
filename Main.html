@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="css-main.css" rel="StyleSheet"/>
+  </head>
+  <body>
+    <p class="myName">Sai Charan Kotari</p>
+    <header>
+      <p><a href="Main.html">About</a></p>
+      <p><a href="html/projects.html" target="_blank" >Projects</a></p>
+      <p><a href="html/profilesCertificates.html" target="_blank" >Profiles & Certifications</a></p>
+      <p><a href="html/contact.html" target="_blank" >Contact</a></p>
+    </header>
+    <main>
+      <div>
+        <input type="radio" name="theme" class="theme1 js-theme-change" data-theme="1" checked/>
+        <input type="radio" name="theme" class="theme2 js-theme-change" data-theme="2" />
+        <input type="radio" name="theme" class="theme3 js-theme-change" data-theme="3" />
+        <input type="radio" name="theme" class="theme4 js-theme-change" data-theme="4" />
+      </div>
+      <img class="myprofile" src="images/professional.jpg" alt="'myself" />
+
+      <div class="bio js-bio">
+        <pre> 
+  I’m Sai Charan Kotari, a B.Tech CSE (AI & Robotics) student at VIT Chennai.
+  
+  I’m passionate about full-stack development, game design, and robotics. 
+  
+  With skills in Java, Python, React, Node.js and 3D modeling, I’ve built projects 
+  
+  ranging from e-commerce platform to interactive 3D games and I enjoy working on 
+  
+  innovative tech solutions.
+        </pre>
+      </div>
+      <a class="resume" href="download/resume3.0.pdf" download> Resume</a>
+        <nav class="navi"> 
+          <span class="s-d" ><button class="js-click" data-bio="0"> Software Development</button></span>
+          <span class="robo"><button class="js-click"  data-bio="1"> Robotics</button></span>
+          <span class="ai-3d"><button class="js-click"  data-bio="2"> AI & 3D</button></span>
+        </nav>
+
+    </main>
+    <div class="circle-blur">
+    </div>
+    
+  <footer>
+    <p class="footer">© 2025 SaiCharanKotari. All rights reserved </p>
+  </footer>
+  <video id="bg-video" autoplay muted loop playsinline poster="professional.jpg">
+      <source src="videos/video1.mp4" type="video/mp4">
+    <!-- <source src="videos/video1.mov" type="video/mp4"> -->
+  </video> 
+  <script src="/Scripts/js-main.js"></script>
+<body>
+</html>
